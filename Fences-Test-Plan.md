@@ -42,7 +42,7 @@ To get more fences, first press `F1` key then type-in `give fence` to get more f
 2. Check fences are connected and make a square
 
 ### Wall Fence
-
+[[images/Create Wall Fence.gif]]
 1. Place a fence near a wall
 2. Check fence is connected to the wall
 
@@ -73,7 +73,7 @@ To get more fences, first press `F1` key then type-in `give fence` to get more f
 3. Check fence on block is destroyed and any link is broken (Does not work. Fence just floats)
 
 ### Wall Fence Block is Destroyed
-
+[[images/Destroy Block Connected to Wall Fence.gif]]
 1. Create a Wall Fence
 2. Destroy the block the fence is linked to
 3. Check link to wall is broken and one fence remains
