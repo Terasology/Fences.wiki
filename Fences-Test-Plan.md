@@ -70,7 +70,7 @@ To get more fences, first press `F1` key then type-in `give fence` to get more f
 [[images/Destroy Block Below Fence.gif]]
 1. Create any type of fence
 2. Destroy block below fence is destroyed
-3. Check fence on block is destroyed and any link is broken (Does not work. Fence just floats)
+3. Check fence on block is destroyed and any link is broken. [Open Issue](https://github.com/MovingBlocks/Terasology/issues/3557)
 
 ### Wall Fence Block is Destroyed
 [[images/Destroy Block Connected to Wall Fence.gif]]
