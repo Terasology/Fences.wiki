@@ -69,7 +69,7 @@ To get more fences, first press `F1` key then type-in `give fence` to get more f
 ### Block Below Fence is Destroyed
 [[images/Destroy Block Below Fence.gif]]
 1. Create any type of fence
-2. Destroy block below fence is destroyed
+2. Destroy block below fence
 3. Check fence floats and link is still connected.
 
 ### Wall Fence Block is Destroyed
